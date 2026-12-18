@@ -1,0 +1,188 @@
+{
+  "_comment": "Organisation rules used by intel/organizations.py. Most name variants are merged automatically (bracketed abbreviations, case/punctuation, near-identical spellings); 'aliases' holds only variants that cannot be inferred. 'type_rules' are checked in order; the first keyword found in the name sets the type.",
+  "aliases": {
+    "Soviet institute Vector": "Vector Institute",
+    "Amercan Embassy in Paris": "American Embassy in Paris",
+    "Center of Disease Control": "CDC",
+    "Farooq training facility": "Farooq training camp",
+    "Central Farmer's Insurance Company": "Central Farmers Auto Insurance Co.",
+    "SCADA systems": "SCADA (infrastructure)"
+  },
+  "threat_groups": [
+    "Al Qaeda",
+    "Hamas",
+    "Hezbollah",
+    "Islamic Jihad",
+    "Taliban",
+    "ELN",
+    "FARC",
+    "God's Aryan Militia",
+    "militant Islamic groups"
+  ],
+  "type_rules": [
+    [
+      "camp",
+      "training camp"
+    ],
+    [
+      "Bank",
+      "financial"
+    ],
+    [
+      "Western Union",
+      "financial"
+    ],
+    [
+      "Insurance",
+      "financial"
+    ],
+    [
+      "BailOut",
+      "financial"
+    ],
+    [
+      "Charities",
+      "front / charity"
+    ],
+    [
+      "Scholarship Fund",
+      "front / charity"
+    ],
+    [
+      "Islamic Circle",
+      "front / charity"
+    ],
+    [
+      "BMI",
+      "front / charity"
+    ],
+    [
+      "Overseas Exports",
+      "front / charity"
+    ],
+    [
+      "Mosque",
+      "religious"
+    ],
+    [
+      "Airline",
+      "transport"
+    ],
+    [
+      "Shipping",
+      "transport"
+    ],
+    [
+      "Freight",
+      "transport"
+    ],
+    [
+      "Car Rental",
+      "transport"
+    ],
+    [
+      "Trailways",
+      "transport"
+    ],
+    [
+      "University",
+      "education"
+    ],
+    [
+      "College",
+      "education"
+    ],
+    [
+      "School",
+      "education"
+    ],
+    [
+      "FBI",
+      "agency"
+    ],
+    [
+      "CIA",
+      "agency"
+    ],
+    [
+      "MI 5",
+      "agency"
+    ],
+    [
+      "MI 6",
+      "agency"
+    ],
+    [
+      "RCMP",
+      "agency"
+    ],
+    [
+      "CSIS",
+      "agency"
+    ],
+    [
+      "USCIS",
+      "agency"
+    ],
+    [
+      "USPS",
+      "agency"
+    ],
+    [
+      "Surete",
+      "agency"
+    ],
+    [
+      "Intelligence",
+      "agency"
+    ],
+    [
+      "intelligence",
+      "agency"
+    ],
+    [
+      "police",
+      "agency"
+    ],
+    [
+      "Cuban military",
+      "state actor"
+    ],
+    [
+      "Cuban government",
+      "state actor"
+    ],
+    [
+      "CDC",
+      "agency"
+    ],
+    [
+      "Cultural Ministry",
+      "state actor"
+    ],
+    [
+      "Vector",
+      "bioweapons lab"
+    ],
+    [
+      "Lines",
+      "transport"
+    ],
+    [
+      "Hotel",
+      "hotel"
+    ],
+    [
+      "Motel",
+      "hotel"
+    ],
+    [
+      "Embassy",
+      "diplomatic"
+    ],
+    [
+      "SCADA",
+      "infrastructure"
+    ]
+  ]
+}

@@ -1,0 +1,1364 @@
+{
+ "_comment": "Reference names used to correct and map countries and US states. Generated from the map outline files (world-atlas / us-atlas); 'name' is the form used in the reports and the GUI, 'map_name' the form in the map file. Not specific to any dataset.",
+ "countries": [
+  {
+   "name": "Afghanistan",
+   "map_name": "Afghanistan",
+   "aliases": []
+  },
+  {
+   "name": "Albania",
+   "map_name": "Albania",
+   "aliases": []
+  },
+  {
+   "name": "Algeria",
+   "map_name": "Algeria",
+   "aliases": []
+  },
+  {
+   "name": "American Samoa",
+   "map_name": "American Samoa",
+   "aliases": []
+  },
+  {
+   "name": "Andorra",
+   "map_name": "Andorra",
+   "aliases": []
+  },
+  {
+   "name": "Angola",
+   "map_name": "Angola",
+   "aliases": []
+  },
+  {
+   "name": "Anguilla",
+   "map_name": "Anguilla",
+   "aliases": []
+  },
+  {
+   "name": "Antarctica",
+   "map_name": "Antarctica",
+   "aliases": []
+  },
+  {
+   "name": "Antigua and Barbuda",
+   "map_name": "Antigua and Barb.",
+   "aliases": [
+    "Antigua and Barb."
+   ]
+  },
+  {
+   "name": "Argentina",
+   "map_name": "Argentina",
+   "aliases": []
+  },
+  {
+   "name": "Armenia",
+   "map_name": "Armenia",
+   "aliases": []
+  },
+  {
+   "name": "Aruba",
+   "map_name": "Aruba",
+   "aliases": []
+  },
+  {
+   "name": "Ashmore and Cartier Islands",
+   "map_name": "Ashmore and Cartier Is.",
+   "aliases": [
+    "Ashmore and Cartier Is."
+   ]
+  },
+  {
+   "name": "Australia",
+   "map_name": "Australia",
+   "aliases": []
+  },
+  {
+   "name": "Austria",
+   "map_name": "Austria",
+   "aliases": []
+  },
+  {
+   "name": "Azerbaijan",
+   "map_name": "Azerbaijan",
+   "aliases": []
+  },
+  {
+   "name": "Bahamas",
+   "map_name": "Bahamas",
+   "aliases": []
+  },
+  {
+   "name": "Bahrain",
+   "map_name": "Bahrain",
+   "aliases": []
+  },
+  {
+   "name": "Bangladesh",
+   "map_name": "Bangladesh",
+   "aliases": []
+  },
+  {
+   "name": "Barbados",
+   "map_name": "Barbados",
+   "aliases": []
+  },
+  {
+   "name": "Belarus",
+   "map_name": "Belarus",
+   "aliases": []
+  },
+  {
+   "name": "Belgium",
+   "map_name": "Belgium",
+   "aliases": []
+  },
+  {
+   "name": "Belize",
+   "map_name": "Belize",
+   "aliases": []
+  },
+  {
+   "name": "Benin",
+   "map_name": "Benin",
+   "aliases": []
+  },
+  {
+   "name": "Bermuda",
+   "map_name": "Bermuda",
+   "aliases": []
+  },
+  {
+   "name": "Bhutan",
+   "map_name": "Bhutan",
+   "aliases": []
+  },
+  {
+   "name": "Bolivia",
+   "map_name": "Bolivia",
+   "aliases": []
+  },
+  {
+   "name": "Bosnia and Herzegovina",
+   "map_name": "Bosnia and Herz.",
+   "aliases": [
+    "Bosnia and Herz."
+   ]
+  },
+  {
+   "name": "Botswana",
+   "map_name": "Botswana",
+   "aliases": []
+  },
+  {
+   "name": "British Indian Ocean Territory",
+   "map_name": "Br. Indian Ocean Ter.",
+   "aliases": [
+    "Br. Indian Ocean Ter."
+   ]
+  },
+  {
+   "name": "Brazil",
+   "map_name": "Brazil",
+   "aliases": []
+  },
+  {
+   "name": "British Virgin Islands",
+   "map_name": "British Virgin Is.",
+   "aliases": [
+    "British Virgin Is."
+   ]
+  },
+  {
+   "name": "Brunei",
+   "map_name": "Brunei",
+   "aliases": []
+  },
+  {
+   "name": "Bulgaria",
+   "map_name": "Bulgaria",
+   "aliases": []
+  },
+  {
+   "name": "Burkina Faso",
+   "map_name": "Burkina Faso",
+   "aliases": []
+  },
+  {
+   "name": "Burundi",
+   "map_name": "Burundi",
+   "aliases": []
+  },
+  {
+   "name": "Cabo Verde",
+   "map_name": "Cabo Verde",
+   "aliases": []
+  },
+  {
+   "name": "Cambodia",
+   "map_name": "Cambodia",
+   "aliases": []
+  },
+  {
+   "name": "Cameroon",
+   "map_name": "Cameroon",
+   "aliases": []
+  },
+  {
+   "name": "Canada",
+   "map_name": "Canada",
+   "aliases": []
+  },
+  {
+   "name": "Cayman Islands",
+   "map_name": "Cayman Is.",
+   "aliases": [
+    "Cayman Is."
+   ]
+  },
+  {
+   "name": "Central African Republic",
+   "map_name": "Central African Rep.",
+   "aliases": [
+    "Central African Rep."
+   ]
+  },
+  {
+   "name": "Chad",
+   "map_name": "Chad",
+   "aliases": []
+  },
+  {
+   "name": "Chile",
+   "map_name": "Chile",
+   "aliases": []
+  },
+  {
+   "name": "China",
+   "map_name": "China",
+   "aliases": []
+  },
+  {
+   "name": "Colombia",
+   "map_name": "Colombia",
+   "aliases": []
+  },
+  {
+   "name": "Comoros",
+   "map_name": "Comoros",
+   "aliases": []
+  },
+  {
+   "name": "Congo",
+   "map_name": "Congo",
+   "aliases": [
+    "Republic of the Congo"
+   ]
+  },
+  {
+   "name": "Cook Islands",
+   "map_name": "Cook Is.",
+   "aliases": [
+    "Cook Is."
+   ]
+  },
+  {
+   "name": "Costa Rica",
+   "map_name": "Costa Rica",
+   "aliases": []
+  },
+  {
+   "name": "Croatia",
+   "map_name": "Croatia",
+   "aliases": []
+  },
+  {
+   "name": "Cuba",
+   "map_name": "Cuba",
+   "aliases": []
+  },
+  {
+   "name": "Curaçao",
+   "map_name": "Curaçao",
+   "aliases": []
+  },
+  {
+   "name": "Cyprus",
+   "map_name": "Cyprus",
+   "aliases": []
+  },
+  {
+   "name": "Czechia",
+   "map_name": "Czechia",
+   "aliases": [
+    "Czech Republic"
+   ]
+  },
+  {
+   "name": "Côte d'Ivoire",
+   "map_name": "Côte d'Ivoire",
+   "aliases": [
+    "Cote d'Ivoire",
+    "Ivory Coast"
+   ]
+  },
+  {
+   "name": "Democratic Republic Congo",
+   "map_name": "Dem. Rep. Congo",
+   "aliases": [
+    "DR Congo",
+    "DRC",
+    "Dem. Rep. Congo"
+   ]
+  },
+  {
+   "name": "Denmark",
+   "map_name": "Denmark",
+   "aliases": []
+  },
+  {
+   "name": "Djibouti",
+   "map_name": "Djibouti",
+   "aliases": []
+  },
+  {
+   "name": "Dominica",
+   "map_name": "Dominica",
+   "aliases": []
+  },
+  {
+   "name": "Dominican Republic",
+   "map_name": "Dominican Rep.",
+   "aliases": [
+    "Dominican Rep."
+   ]
+  },
+  {
+   "name": "Ecuador",
+   "map_name": "Ecuador",
+   "aliases": []
+  },
+  {
+   "name": "Egypt",
+   "map_name": "Egypt",
+   "aliases": []
+  },
+  {
+   "name": "El Salvador",
+   "map_name": "El Salvador",
+   "aliases": []
+  },
+  {
+   "name": "Equatorial Guinea",
+   "map_name": "Eq. Guinea",
+   "aliases": [
+    "Eq. Guinea"
+   ]
+  },
+  {
+   "name": "Eritrea",
+   "map_name": "Eritrea",
+   "aliases": []
+  },
+  {
+   "name": "Estonia",
+   "map_name": "Estonia",
+   "aliases": []
+  },
+  {
+   "name": "Ethiopia",
+   "map_name": "Ethiopia",
+   "aliases": []
+  },
+  {
+   "name": "Faeroe Islands",
+   "map_name": "Faeroe Is.",
+   "aliases": [
+    "Faeroe Is."
+   ]
+  },
+  {
+   "name": "Falkland Islands",
+   "map_name": "Falkland Is.",
+   "aliases": [
+    "Falkland Is."
+   ]
+  },
+  {
+   "name": "Fiji",
+   "map_name": "Fiji",
+   "aliases": []
+  },
+  {
+   "name": "Finland",
+   "map_name": "Finland",
+   "aliases": []
+  },
+  {
+   "name": "French Polynesia",
+   "map_name": "Fr. Polynesia",
+   "aliases": [
+    "Fr. Polynesia"
+   ]
+  },
+  {
+   "name": "French South Antarctic Lands",
+   "map_name": "Fr. S. Antarctic Lands",
+   "aliases": [
+    "Fr. S. Antarctic Lands"
+   ]
+  },
+  {
+   "name": "France",
+   "map_name": "France",
+   "aliases": []
+  },
+  {
+   "name": "Gabon",
+   "map_name": "Gabon",
+   "aliases": []
+  },
+  {
+   "name": "Gambia",
+   "map_name": "Gambia",
+   "aliases": []
+  },
+  {
+   "name": "Georgia",
+   "map_name": "Georgia",
+   "aliases": []
+  },
+  {
+   "name": "Germany",
+   "map_name": "Germany",
+   "aliases": []
+  },
+  {
+   "name": "Ghana",
+   "map_name": "Ghana",
+   "aliases": []
+  },
+  {
+   "name": "Greece",
+   "map_name": "Greece",
+   "aliases": []
+  },
+  {
+   "name": "Greenland",
+   "map_name": "Greenland",
+   "aliases": []
+  },
+  {
+   "name": "Grenada",
+   "map_name": "Grenada",
+   "aliases": []
+  },
+  {
+   "name": "Guam",
+   "map_name": "Guam",
+   "aliases": []
+  },
+  {
+   "name": "Guatemala",
+   "map_name": "Guatemala",
+   "aliases": []
+  },
+  {
+   "name": "Guernsey",
+   "map_name": "Guernsey",
+   "aliases": []
+  },
+  {
+   "name": "Guinea",
+   "map_name": "Guinea",
+   "aliases": []
+  },
+  {
+   "name": "Guinea-Bissau",
+   "map_name": "Guinea-Bissau",
+   "aliases": []
+  },
+  {
+   "name": "Guyana",
+   "map_name": "Guyana",
+   "aliases": []
+  },
+  {
+   "name": "Haiti",
+   "map_name": "Haiti",
+   "aliases": []
+  },
+  {
+   "name": "Heard Island and McDonald Islands",
+   "map_name": "Heard I. and McDonald Is.",
+   "aliases": [
+    "Heard I. and McDonald Is."
+   ]
+  },
+  {
+   "name": "Honduras",
+   "map_name": "Honduras",
+   "aliases": []
+  },
+  {
+   "name": "Hong Kong",
+   "map_name": "Hong Kong",
+   "aliases": []
+  },
+  {
+   "name": "Hungary",
+   "map_name": "Hungary",
+   "aliases": []
+  },
+  {
+   "name": "Iceland",
+   "map_name": "Iceland",
+   "aliases": []
+  },
+  {
+   "name": "India",
+   "map_name": "India",
+   "aliases": []
+  },
+  {
+   "name": "Indian Ocean Territory",
+   "map_name": "Indian Ocean Ter.",
+   "aliases": [
+    "Indian Ocean Ter."
+   ]
+  },
+  {
+   "name": "Indonesia",
+   "map_name": "Indonesia",
+   "aliases": []
+  },
+  {
+   "name": "Iran",
+   "map_name": "Iran",
+   "aliases": []
+  },
+  {
+   "name": "Iraq",
+   "map_name": "Iraq",
+   "aliases": []
+  },
+  {
+   "name": "Ireland",
+   "map_name": "Ireland",
+   "aliases": []
+  },
+  {
+   "name": "Isle of Man",
+   "map_name": "Isle of Man",
+   "aliases": []
+  },
+  {
+   "name": "Israel",
+   "map_name": "Israel",
+   "aliases": []
+  },
+  {
+   "name": "Italy",
+   "map_name": "Italy",
+   "aliases": []
+  },
+  {
+   "name": "Jamaica",
+   "map_name": "Jamaica",
+   "aliases": []
+  },
+  {
+   "name": "Japan",
+   "map_name": "Japan",
+   "aliases": []
+  },
+  {
+   "name": "Jersey",
+   "map_name": "Jersey",
+   "aliases": []
+  },
+  {
+   "name": "Jordan",
+   "map_name": "Jordan",
+   "aliases": []
+  },
+  {
+   "name": "Kazakhstan",
+   "map_name": "Kazakhstan",
+   "aliases": []
+  },
+  {
+   "name": "Kenya",
+   "map_name": "Kenya",
+   "aliases": []
+  },
+  {
+   "name": "Kiribati",
+   "map_name": "Kiribati",
+   "aliases": []
+  },
+  {
+   "name": "Kosovo",
+   "map_name": "Kosovo",
+   "aliases": []
+  },
+  {
+   "name": "Kuwait",
+   "map_name": "Kuwait",
+   "aliases": []
+  },
+  {
+   "name": "Kyrgyzstan",
+   "map_name": "Kyrgyzstan",
+   "aliases": []
+  },
+  {
+   "name": "Laos",
+   "map_name": "Laos",
+   "aliases": []
+  },
+  {
+   "name": "Latvia",
+   "map_name": "Latvia",
+   "aliases": []
+  },
+  {
+   "name": "Lebanon",
+   "map_name": "Lebanon",
+   "aliases": []
+  },
+  {
+   "name": "Lesotho",
+   "map_name": "Lesotho",
+   "aliases": []
+  },
+  {
+   "name": "Liberia",
+   "map_name": "Liberia",
+   "aliases": []
+  },
+  {
+   "name": "Libya",
+   "map_name": "Libya",
+   "aliases": []
+  },
+  {
+   "name": "Liechtenstein",
+   "map_name": "Liechtenstein",
+   "aliases": []
+  },
+  {
+   "name": "Lithuania",
+   "map_name": "Lithuania",
+   "aliases": []
+  },
+  {
+   "name": "Luxembourg",
+   "map_name": "Luxembourg",
+   "aliases": []
+  },
+  {
+   "name": "Macao",
+   "map_name": "Macao",
+   "aliases": []
+  },
+  {
+   "name": "Macedonia",
+   "map_name": "Macedonia",
+   "aliases": [
+    "North Macedonia"
+   ]
+  },
+  {
+   "name": "Madagascar",
+   "map_name": "Madagascar",
+   "aliases": []
+  },
+  {
+   "name": "Malawi",
+   "map_name": "Malawi",
+   "aliases": []
+  },
+  {
+   "name": "Malaysia",
+   "map_name": "Malaysia",
+   "aliases": []
+  },
+  {
+   "name": "Maldives",
+   "map_name": "Maldives",
+   "aliases": []
+  },
+  {
+   "name": "Mali",
+   "map_name": "Mali",
+   "aliases": []
+  },
+  {
+   "name": "Malta",
+   "map_name": "Malta",
+   "aliases": []
+  },
+  {
+   "name": "Marshall Islands",
+   "map_name": "Marshall Is.",
+   "aliases": [
+    "Marshall Is."
+   ]
+  },
+  {
+   "name": "Mauritania",
+   "map_name": "Mauritania",
+   "aliases": []
+  },
+  {
+   "name": "Mauritius",
+   "map_name": "Mauritius",
+   "aliases": []
+  },
+  {
+   "name": "Mexico",
+   "map_name": "Mexico",
+   "aliases": []
+  },
+  {
+   "name": "Micronesia",
+   "map_name": "Micronesia",
+   "aliases": []
+  },
+  {
+   "name": "Moldova",
+   "map_name": "Moldova",
+   "aliases": []
+  },
+  {
+   "name": "Monaco",
+   "map_name": "Monaco",
+   "aliases": []
+  },
+  {
+   "name": "Mongolia",
+   "map_name": "Mongolia",
+   "aliases": []
+  },
+  {
+   "name": "Montenegro",
+   "map_name": "Montenegro",
+   "aliases": []
+  },
+  {
+   "name": "Montserrat",
+   "map_name": "Montserrat",
+   "aliases": []
+  },
+  {
+   "name": "Morocco",
+   "map_name": "Morocco",
+   "aliases": []
+  },
+  {
+   "name": "Mozambique",
+   "map_name": "Mozambique",
+   "aliases": []
+  },
+  {
+   "name": "Myanmar",
+   "map_name": "Myanmar",
+   "aliases": [
+    "Burma"
+   ]
+  },
+  {
+   "name": "Northern Cyprus",
+   "map_name": "N. Cyprus",
+   "aliases": [
+    "N. Cyprus"
+   ]
+  },
+  {
+   "name": "Northern Mariana Islands",
+   "map_name": "N. Mariana Is.",
+   "aliases": [
+    "N. Mariana Is."
+   ]
+  },
+  {
+   "name": "Namibia",
+   "map_name": "Namibia",
+   "aliases": []
+  },
+  {
+   "name": "Nauru",
+   "map_name": "Nauru",
+   "aliases": []
+  },
+  {
+   "name": "Nepal",
+   "map_name": "Nepal",
+   "aliases": []
+  },
+  {
+   "name": "Netherlands",
+   "map_name": "Netherlands",
+   "aliases": [
+    "Holland"
+   ]
+  },
+  {
+   "name": "New Caledonia",
+   "map_name": "New Caledonia",
+   "aliases": []
+  },
+  {
+   "name": "New Zealand",
+   "map_name": "New Zealand",
+   "aliases": []
+  },
+  {
+   "name": "Nicaragua",
+   "map_name": "Nicaragua",
+   "aliases": []
+  },
+  {
+   "name": "Niger",
+   "map_name": "Niger",
+   "aliases": []
+  },
+  {
+   "name": "Nigeria",
+   "map_name": "Nigeria",
+   "aliases": []
+  },
+  {
+   "name": "Niue",
+   "map_name": "Niue",
+   "aliases": []
+  },
+  {
+   "name": "Norfolk Island",
+   "map_name": "Norfolk Island",
+   "aliases": []
+  },
+  {
+   "name": "North Korea",
+   "map_name": "North Korea",
+   "aliases": []
+  },
+  {
+   "name": "Norway",
+   "map_name": "Norway",
+   "aliases": []
+  },
+  {
+   "name": "Oman",
+   "map_name": "Oman",
+   "aliases": []
+  },
+  {
+   "name": "Pakistan",
+   "map_name": "Pakistan",
+   "aliases": []
+  },
+  {
+   "name": "Palau",
+   "map_name": "Palau",
+   "aliases": []
+  },
+  {
+   "name": "Palestine",
+   "map_name": "Palestine",
+   "aliases": [
+    "State of Palestine"
+   ]
+  },
+  {
+   "name": "Panama",
+   "map_name": "Panama",
+   "aliases": []
+  },
+  {
+   "name": "Papua New Guinea",
+   "map_name": "Papua New Guinea",
+   "aliases": []
+  },
+  {
+   "name": "Paraguay",
+   "map_name": "Paraguay",
+   "aliases": []
+  },
+  {
+   "name": "Peru",
+   "map_name": "Peru",
+   "aliases": []
+  },
+  {
+   "name": "Philippines",
+   "map_name": "Philippines",
+   "aliases": []
+  },
+  {
+   "name": "Pitcairn Islands",
+   "map_name": "Pitcairn Is.",
+   "aliases": [
+    "Pitcairn Is."
+   ]
+  },
+  {
+   "name": "Poland",
+   "map_name": "Poland",
+   "aliases": []
+  },
+  {
+   "name": "Portugal",
+   "map_name": "Portugal",
+   "aliases": []
+  },
+  {
+   "name": "Puerto Rico",
+   "map_name": "Puerto Rico",
+   "aliases": []
+  },
+  {
+   "name": "Qatar",
+   "map_name": "Qatar",
+   "aliases": []
+  },
+  {
+   "name": "Romania",
+   "map_name": "Romania",
+   "aliases": []
+  },
+  {
+   "name": "Russia",
+   "map_name": "Russia",
+   "aliases": [
+    "Russian Federation"
+   ]
+  },
+  {
+   "name": "Rwanda",
+   "map_name": "Rwanda",
+   "aliases": []
+  },
+  {
+   "name": "South Georgia and the Islands",
+   "map_name": "S. Geo. and the Is.",
+   "aliases": [
+    "S. Geo. and the Is."
+   ]
+  },
+  {
+   "name": "South Sudan",
+   "map_name": "S. Sudan",
+   "aliases": [
+    "S. Sudan"
+   ]
+  },
+  {
+   "name": "Saint Helena",
+   "map_name": "Saint Helena",
+   "aliases": []
+  },
+  {
+   "name": "Saint Lucia",
+   "map_name": "Saint Lucia",
+   "aliases": []
+  },
+  {
+   "name": "Samoa",
+   "map_name": "Samoa",
+   "aliases": []
+  },
+  {
+   "name": "San Marino",
+   "map_name": "San Marino",
+   "aliases": []
+  },
+  {
+   "name": "Saudi Arabia",
+   "map_name": "Saudi Arabia",
+   "aliases": []
+  },
+  {
+   "name": "Senegal",
+   "map_name": "Senegal",
+   "aliases": []
+  },
+  {
+   "name": "Serbia",
+   "map_name": "Serbia",
+   "aliases": []
+  },
+  {
+   "name": "Seychelles",
+   "map_name": "Seychelles",
+   "aliases": []
+  },
+  {
+   "name": "Siachen Glacier",
+   "map_name": "Siachen Glacier",
+   "aliases": []
+  },
+  {
+   "name": "Sierra Leone",
+   "map_name": "Sierra Leone",
+   "aliases": []
+  },
+  {
+   "name": "Singapore",
+   "map_name": "Singapore",
+   "aliases": []
+  },
+  {
+   "name": "Sint Maarten",
+   "map_name": "Sint Maarten",
+   "aliases": []
+  },
+  {
+   "name": "Slovakia",
+   "map_name": "Slovakia",
+   "aliases": []
+  },
+  {
+   "name": "Slovenia",
+   "map_name": "Slovenia",
+   "aliases": []
+  },
+  {
+   "name": "Solomon Islands",
+   "map_name": "Solomon Is.",
+   "aliases": [
+    "Solomon Is."
+   ]
+  },
+  {
+   "name": "Somalia",
+   "map_name": "Somalia",
+   "aliases": []
+  },
+  {
+   "name": "Somaliland",
+   "map_name": "Somaliland",
+   "aliases": []
+  },
+  {
+   "name": "South Africa",
+   "map_name": "South Africa",
+   "aliases": []
+  },
+  {
+   "name": "South Korea",
+   "map_name": "South Korea",
+   "aliases": []
+  },
+  {
+   "name": "Spain",
+   "map_name": "Spain",
+   "aliases": []
+  },
+  {
+   "name": "Sri Lanka",
+   "map_name": "Sri Lanka",
+   "aliases": []
+  },
+  {
+   "name": "St-Barthélemy",
+   "map_name": "St-Barthélemy",
+   "aliases": []
+  },
+  {
+   "name": "St-Martin",
+   "map_name": "St-Martin",
+   "aliases": []
+  },
+  {
+   "name": "Saint Kitts and Nevis",
+   "map_name": "St. Kitts and Nevis",
+   "aliases": [
+    "St. Kitts and Nevis"
+   ]
+  },
+  {
+   "name": "Saint Pierre and Miquelon",
+   "map_name": "St. Pierre and Miquelon",
+   "aliases": [
+    "St. Pierre and Miquelon"
+   ]
+  },
+  {
+   "name": "Saint Vincent and Grenadines",
+   "map_name": "St. Vin. and Gren.",
+   "aliases": [
+    "St. Vin. and Gren."
+   ]
+  },
+  {
+   "name": "Sudan",
+   "map_name": "Sudan",
+   "aliases": []
+  },
+  {
+   "name": "Suriname",
+   "map_name": "Suriname",
+   "aliases": []
+  },
+  {
+   "name": "Sweden",
+   "map_name": "Sweden",
+   "aliases": []
+  },
+  {
+   "name": "Switzerland",
+   "map_name": "Switzerland",
+   "aliases": []
+  },
+  {
+   "name": "Syria",
+   "map_name": "Syria",
+   "aliases": []
+  },
+  {
+   "name": "São Tomé and Principe",
+   "map_name": "São Tomé and Principe",
+   "aliases": []
+  },
+  {
+   "name": "Taiwan",
+   "map_name": "Taiwan",
+   "aliases": []
+  },
+  {
+   "name": "Tajikistan",
+   "map_name": "Tajikistan",
+   "aliases": []
+  },
+  {
+   "name": "Tanzania",
+   "map_name": "Tanzania",
+   "aliases": []
+  },
+  {
+   "name": "Thailand",
+   "map_name": "Thailand",
+   "aliases": []
+  },
+  {
+   "name": "Timor-Leste",
+   "map_name": "Timor-Leste",
+   "aliases": []
+  },
+  {
+   "name": "Togo",
+   "map_name": "Togo",
+   "aliases": []
+  },
+  {
+   "name": "Tonga",
+   "map_name": "Tonga",
+   "aliases": []
+  },
+  {
+   "name": "Trinidad and Tobago",
+   "map_name": "Trinidad and Tobago",
+   "aliases": []
+  },
+  {
+   "name": "Tunisia",
+   "map_name": "Tunisia",
+   "aliases": []
+  },
+  {
+   "name": "Turkey",
+   "map_name": "Turkey",
+   "aliases": []
+  },
+  {
+   "name": "Turkmenistan",
+   "map_name": "Turkmenistan",
+   "aliases": []
+  },
+  {
+   "name": "Turks and Caicos Islands",
+   "map_name": "Turks and Caicos Is.",
+   "aliases": [
+    "Turks and Caicos Is."
+   ]
+  },
+  {
+   "name": "U.S. Virgin Islands",
+   "map_name": "U.S. Virgin Is.",
+   "aliases": [
+    "U.S. Virgin Is."
+   ]
+  },
+  {
+   "name": "Uganda",
+   "map_name": "Uganda",
+   "aliases": []
+  },
+  {
+   "name": "Ukraine",
+   "map_name": "Ukraine",
+   "aliases": []
+  },
+  {
+   "name": "UAE",
+   "map_name": "United Arab Emirates",
+   "aliases": [
+    "United Arab Emirates"
+   ]
+  },
+  {
+   "name": "UK",
+   "map_name": "United Kingdom",
+   "aliases": [
+    "Britain",
+    "England",
+    "Great Britain",
+    "Northern Ireland",
+    "Scotland",
+    "United Kingdom",
+    "Wales"
+   ]
+  },
+  {
+   "name": "USA",
+   "map_name": "United States of America",
+   "aliases": [
+    "America",
+    "U.S.",
+    "U.S.A.",
+    "US",
+    "United States",
+    "United States of America"
+   ]
+  },
+  {
+   "name": "Uruguay",
+   "map_name": "Uruguay",
+   "aliases": []
+  },
+  {
+   "name": "Uzbekistan",
+   "map_name": "Uzbekistan",
+   "aliases": []
+  },
+  {
+   "name": "Vanuatu",
+   "map_name": "Vanuatu",
+   "aliases": []
+  },
+  {
+   "name": "Vatican",
+   "map_name": "Vatican",
+   "aliases": []
+  },
+  {
+   "name": "Venezuela",
+   "map_name": "Venezuela",
+   "aliases": []
+  },
+  {
+   "name": "Vietnam",
+   "map_name": "Vietnam",
+   "aliases": []
+  },
+  {
+   "name": "Western Sahara",
+   "map_name": "W. Sahara",
+   "aliases": [
+    "W. Sahara"
+   ]
+  },
+  {
+   "name": "Wallis and Futuna Islands",
+   "map_name": "Wallis and Futuna Is.",
+   "aliases": [
+    "Wallis and Futuna Is."
+   ]
+  },
+  {
+   "name": "Yemen",
+   "map_name": "Yemen",
+   "aliases": []
+  },
+  {
+   "name": "Zambia",
+   "map_name": "Zambia",
+   "aliases": []
+  },
+  {
+   "name": "Zimbabwe",
+   "map_name": "Zimbabwe",
+   "aliases": []
+  },
+  {
+   "name": "eSwatini",
+   "map_name": "eSwatini",
+   "aliases": [
+    "Eswatini",
+    "Swaziland"
+   ]
+  },
+  {
+   "name": "Åland",
+   "map_name": "Åland",
+   "aliases": []
+  }
+ ],
+ "us_states": {
+  "Alabama": "AL",
+  "Alaska": "AK",
+  "Arizona": "AZ",
+  "Arkansas": "AR",
+  "California": "CA",
+  "Colorado": "CO",
+  "Connecticut": "CT",
+  "Delaware": "DE",
+  "District of Columbia": "DC",
+  "Florida": "FL",
+  "Georgia": "GA",
+  "Hawaii": "HI",
+  "Idaho": "ID",
+  "Illinois": "IL",
+  "Indiana": "IN",
+  "Iowa": "IA",
+  "Kansas": "KS",
+  "Kentucky": "KY",
+  "Louisiana": "LA",
+  "Maine": "ME",
+  "Maryland": "MD",
+  "Massachusetts": "MA",
+  "Michigan": "MI",
+  "Minnesota": "MN",
+  "Mississippi": "MS",
+  "Missouri": "MO",
+  "Montana": "MT",
+  "Nebraska": "NE",
+  "Nevada": "NV",
+  "New Hampshire": "NH",
+  "New Jersey": "NJ",
+  "New Mexico": "NM",
+  "New York": "NY",
+  "North Carolina": "NC",
+  "North Dakota": "ND",
+  "Ohio": "OH",
+  "Oklahoma": "OK",
+  "Oregon": "OR",
+  "Pennsylvania": "PA",
+  "Rhode Island": "RI",
+  "South Carolina": "SC",
+  "South Dakota": "SD",
+  "Tennessee": "TN",
+  "Texas": "TX",
+  "Utah": "UT",
+  "Vermont": "VT",
+  "Virginia": "VA",
+  "Washington": "WA",
+  "West Virginia": "WV",
+  "Wisconsin": "WI",
+  "Wyoming": "WY"
+ }
+}

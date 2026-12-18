@@ -1,0 +1,123 @@
+{
+  "_comment": "Analyst overrides for entity resolution. Most aliases are detected automatically from the report text; list here only links that need human judgement, and pairs that must never be merged.",
+  "same_person": [
+    {
+      "names": [
+        "Adnan Hijazi",
+        "A. H."
+      ],
+      "primary": "Adnan Hijazi",
+      "confidence": "confirmed",
+      "report_id": "FBI_11",
+      "evidence": "File search for the initials on Salah's envelope: 'One person was identified with the initials A. H. in Newark; his name is Adnan Hijazi.'"
+    },
+    {
+      "names": [
+        "Abdul al Nami",
+        "Ali"
+      ],
+      "primary": "Abdul al Nami",
+      "confidence": "confirmed",
+      "report_id": "FBI_34",
+      "evidence": "Derwish: 'I never knew him by the name Abdul; I knew him as Ali.'"
+    },
+    {
+      "names": [
+        "Boris Bugarov",
+        "Boris"
+      ],
+      "primary": "Boris Bugarov",
+      "confidence": "probable",
+      "report_id": "NSA_22",
+      "evidence": "Caller from a Cuban government office in Havana says 'Pyotr, Boris here'; Bugarov lives in Havana and worked with Safrygin at Vector."
+    },
+    {
+      "names": [
+        "Pyotr Safrygin",
+        "Pyotr"
+      ],
+      "primary": "Pyotr Safrygin",
+      "confidence": "probable",
+      "report_id": "NSA_22",
+      "evidence": "Call received at Central Russia Airlines, where Safrygin is director of security."
+    },
+    {
+      "names": [
+        "Abu Hafs",
+        "Hafs or Halfs"
+      ],
+      "primary": "Abu Hafs",
+      "confidence": "probable",
+      "report_id": "FBI_25",
+      "evidence": "Informant heard a Middle Easterner called 'Hafs' with Shamrani; Abu Hafs is a known alias of Abdillah Zinedine."
+    },
+    {
+      "names": [
+        "Ahmed Doha",
+        "A. Doman"
+      ],
+      "primary": "Ahmed Doha",
+      "confidence": "probable",
+      "report_id": "FBI_13",
+      "evidence": "Letter signed A. Doman gives the return address 231 12th St., Columbia MO, which is Doha's apartment (FBI_10)."
+    },
+    {
+      "names": [
+        "Saeed Hasham",
+        "S. H."
+      ],
+      "primary": "Saeed Hasham",
+      "confidence": "probable",
+      "report_id": "CIA_37",
+      "evidence": "Funding message addressed to 'S. H in Chitral'; DIA_2 places Saeed Hasham in Chitral."
+    },
+    {
+      "names": [
+        "Carlos Morales",
+        "al Ghamdi"
+      ],
+      "primary": "Carlos Morales",
+      "confidence": "probable",
+      "report_id": "CIA_40",
+      "evidence": "The third al Ghamdi son (Saudi) is said to be a cab driver in Santo Domingo; Carlos Morales is a Santo Domingo taxi driver who speaks fluent Arabic and whose Argentine birth certificate may be forged (CIA_23, CIA_30)."
+    }
+  ],
+  "distinct": [
+    [
+      "Reginald Cooper",
+      "Ralph Bean"
+    ],
+    [
+      "Jamal al Shibh",
+      "Ramzi al Shibh"
+    ],
+    [
+      "Fahd Jehani",
+      "Khaled Jehani"
+    ],
+    [
+      "Mohamed al Omari",
+      "Ali al-Omari"
+    ],
+    [
+      "Fahd Khadr",
+      "Said Khadr"
+    ],
+    [
+      "Saeed al Nami",
+      "Abdul al Nami"
+    ],
+    [
+      "Jose",
+      "Jose Escalante"
+    ],
+    [
+      "Carlos",
+      "Carlos Morales"
+    ],
+    [
+      "Martha Mason",
+      "Mounir Mzoudi"
+    ]
+  ]
+}

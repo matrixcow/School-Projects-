@@ -1,0 +1,343 @@
+* { box-sizing: border-box; }  /* Element Sizing style for proportional display */
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #e0e0e0;   /* Page Background - Light Grey */
+  color: #000;           /* Default Text Color - Dark Grey, nearly black */
+}
+
+header {
+  background: #111;      /* Header Bar */
+  color: #fff;           /* Text Color - White */
+  padding: 16px 24px;
+}
+
+header h1 {
+  margin: 0;             /* Header Text */
+  font-size: 1.4rem;
+}
+
+main {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+header p {
+  margin: 4px 0 0;       /* Sub-header Text */
+  font-size: 0.9rem;
+  color: #ccc;           /* Text Color - Grey */
+}
+
+h2 {
+  font-size: 1.15rem;
+  margin: 8px 0 4px;
+}
+
+/* Table styled like the W3Schools HTML tables examples */
+/* https://www.w3schools.com/html/html_tables.asp */
+.table-wrapper {
+  overflow-x: auto;
+  margin-top: 24px;
+}
+
+table {
+  font-family: arial, sans-serif;
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 0.85rem;
+  background: #fff;
+}
+
+caption {
+  text-align: left;
+  font-weight: bold;
+  padding: 8px 0;
+}
+
+td, th {
+  border: 1px solid #dddddd;
+  text-align: left;
+  padding: 8px;
+  vertical-align: top;
+}
+
+tr:nth-child(even) {
+  background-color: #dddddd;
+}
+
+/* Sortable column headings */
+th button {
+  border: 0;
+  background: transparent;
+  font: inherit;
+  font-weight: bold;
+  padding: 0;
+  cursor: pointer;
+}
+
+th[aria-sort="ascending"] button::after { content: " \25B2"; }
+th[aria-sort="descending"] button::after { content: " \25BC"; }
+
+/* How-to box above the views */
+.connections-guide {
+  padding: 12px 16px;
+  background: #f7fbff;
+  border-left: 4px solid #23619a;
+  border-radius: 4px;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.keyboard-help {
+  display: block;
+  color: #444;
+  font-size: 0.88rem;
+  margin-top: 3px;
+}
+
+.example-reference {
+  color: #075896;
+  text-decoration: underline dotted;
+  text-underline-offset: 3px;
+}
+
+/* Names inside report text that can be selected */
+.data-reference {
+  display: inline;
+  border: 0;
+  border-bottom: 1px dotted #075896;
+  border-radius: 2px;
+  background: #e8f2fe;
+  color: #064a82;
+  font: inherit;
+  line-height: inherit;
+  padding: 0 2px;
+  vertical-align: baseline;
+  cursor: pointer;
+}
+
+.data-reference:hover,
+.data-reference:focus-visible {
+  background: #c9e6ff;
+  border-bottom-style: solid;
+}
+
+.data-reference.is-connected {
+  background: #ffeaad;
+  color: #563c00;
+  border-bottom: 2px solid #b17800;
+}
+
+/* Selection panel, kept in view while scrolling */
+.connection-panel[hidden] {
+  display: none;
+}
+
+.connection-panel {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: #fff;
+  border: 1px solid #8fb2d1;
+  border-left: 5px solid #23619a;
+  border-radius: 5px;
+  padding: 10px 12px;
+  margin: 0 0 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+  line-height: 1.5;
+}
+
+#connection-summary { display: block; font-weight: 600; margin-bottom: 8px; }
+
+.connection-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+
+/* Shared button look (selection panel, tabs, map zoom) */
+.connection-actions button,
+.view-tabs button,
+.chart-controls button {
+  background: #f0f5f9;
+  border: 1px solid #96aaba;
+  border-radius: 4px;
+  color: #1c405a;
+  cursor: pointer;
+  font: inherit;
+  font-size: 0.85rem;
+  padding: 6px 10px;
+}
+
+.connection-actions button:hover,
+.view-tabs button:hover,
+.chart-controls button:hover { background: #d9e9f7; }
+
+.table-note { font-size: 0.93rem; margin: 8px 0 0; }
+
+/* Tabs: one per analysis question */
+.view-tabs {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+
+.view-tabs button { font-size: 0.95rem; padding: 8px 14px; }
+
+.view-tabs button[aria-selected="true"] {
+  background: #23619a;
+  border-color: #23619a;
+  color: #fff;
+}
+
+.view {
+  background: #f4f4f4;
+  border-radius: 5px;
+  padding: 16px;
+}
+
+/* Clickable names / IDs inside table cells */
+.cell-button {
+  display: block;
+  width: 100%;
+  text-align: left;
+  border: 0;
+  border-radius: 2px;
+  background: transparent;
+  color: #064a82;
+  font: inherit;
+  padding: 1px 0;
+  cursor: pointer;
+  text-decoration: underline dotted;
+  text-underline-offset: 2px;
+}
+
+.cell-button:hover,
+.cell-button:focus-visible { background: #d8ebff; }
+
+tr.is-connected td {
+  background: #ffe7a0 !important;
+}
+
+tr.empty-row td { color: #555; font-style: italic; }
+
+tr.is-connected .cell-button { color: #3d2c04; font-weight: 700; }
+
+.data-reference:focus-visible,
+.cell-button:focus-visible,
+.connection-actions button:focus-visible,
+.view-tabs button:focus-visible,
+.chart-controls button:focus-visible,
+th button:focus-visible {
+  outline: 3px solid #185cab;
+  outline-offset: 2px;
+}
+
+/* Keep scrolled-to cards visible under the sticky selection panel. */
+.detail-card, .view { scroll-margin-top: 130px; }
+
+/* Chart options row */
+.chart-controls {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  align-items: center;
+  margin: 14px 0 6px;
+  font-size: 0.9rem;
+}
+
+.chart-controls label { display: inline-flex; gap: 6px; align-items: center; }
+
+/* Charts */
+.chart-card {
+  margin: 8px 0 0;
+  background: #fff;
+  border: 1px solid #cfcfcf;
+  border-radius: 5px;
+  padding: 8px;
+}
+
+.chart-card svg { display: block; width: 100%; height: auto; }
+
+.legend {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  font-size: 0.82rem;
+  color: #333;
+  padding: 6px 4px 0;
+}
+
+.legend-swatch {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  margin-right: 5px;
+  vertical-align: -1px;
+  border: 1px solid #555;
+}
+
+.axis text, .lane-label, .node-label, .bar-label { font-size: 11px; fill: #222; }
+.lane-label { cursor: pointer; }
+.lane-label:hover { text-decoration: underline; }
+.node-label { pointer-events: none; paint-order: stroke; stroke: #fff; stroke-width: 3px; }
+.is-dimmed { opacity: 0.12; }
+.country { fill: #ececec; stroke: #b5b5b5; stroke-width: 0.4; }
+.lane-band:nth-child(even) { fill: #f5f5f5; }
+
+/* Detail cards: person profile and report reader */
+.detail-card {
+  background: #fff;
+  border: 1px solid #8fb2d1;
+  border-left: 5px solid #b17800;
+  border-radius: 5px;
+  padding: 12px 16px;
+  margin-top: 16px;
+  line-height: 1.55;
+}
+
+.detail-card h3 { margin: 0 0 6px; font-size: 1.05rem; }
+.detail-card ul { margin: 4px 0 8px; padding-left: 20px; }
+.detail-meta { color: #444; font-size: 0.88rem; }
+
+.report-text { margin: 10px 0 0; }
+
+mark.threat-term { background: #f9d3cf; color: inherit; padding: 0 1px; border-radius: 2px; }
+mark.code-word { background: #e3d4f5; color: inherit; padding: 0 1px; border-radius: 2px; font-style: italic; }
+
+/* Small horizontal bars inside tables */
+.score-bar { display: flex; height: 12px; width: 120px; background: #eee; margin-top: 3px; }
+.score-bar span { display: block; height: 100%; }
+
+.status-pill {
+  display: inline-block;
+  padding: 0 6px;
+  border-radius: 8px;
+  font-size: 0.78rem;
+  border: 1px solid #888;
+  background: #fff;
+  white-space: nowrap;
+}
+
+.tooltip {
+  position: fixed;
+  z-index: 20;
+  max-width: 340px;
+  background: #111;
+  color: #fff;
+  font-size: 0.8rem;
+  line-height: 1.4;
+  padding: 6px 8px;
+  border-radius: 4px;
+  pointer-events: none;
+}
+
+.tooltip[hidden] { display: none; }
+
+/* Data quality tab */
+code { background: #e8e8e8; padding: 0 3px; border-radius: 2px; font-size: 0.9em; }
+details summary { cursor: pointer; font-weight: bold; padding: 8px 0; }
+
+@media (max-width: 700px) {
+  main { padding: 16px; }
+  .connection-actions button { flex: 1 1 auto; }
+}

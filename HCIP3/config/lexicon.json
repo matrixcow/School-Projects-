@@ -1,0 +1,250 @@
+{
+  "_comment": "Weighted term lists. Each pattern is a case-insensitive regular expression matched on word boundaries. Weights are 1 (weak signal) to 4 (strong signal). Code words that recur in intercepts are found automatically (intel/discovery.py); 'confirmed_code_words' holds one-off code words an analyst has confirmed. Suggested new threat terms appear in the GUI's Data quality tab.",
+  "threat_categories": {
+    "explosives": {
+      "label": "Explosives / bombing",
+      "terms": {
+        "semtex": 3,
+        "c-4": 3,
+        "hmtd": 3,
+        "rdx": 3,
+        "explosives?": 3,
+        "explosive devices?": 3,
+        "blow up": 3,
+        "faire sauter": 2,
+        "bomb(?:s|ing|ings|ers)?": 2,
+        "urea": 1,
+        "aluminum sulfate": 1,
+        "detonat\\w*": 2
+      }
+    },
+    "chemical": {
+      "label": "Chemical weapons",
+      "terms": {
+        "sarin": 4,
+        "ricin": 4,
+        "chemical weapons?": 4,
+        "chemicals necessary": 2,
+        "cocktails": 2
+      }
+    },
+    "biological": {
+      "label": "Biological weapons / agents",
+      "terms": {
+        "smallpox": 4,
+        "pneumonic plague": 4,
+        "legionella": 3,
+        "bioweapons?": 4,
+        "biological weapons?": 4,
+        "bw work": 3,
+        "aerosoli[sz]ed": 3,
+        "foot and mouth disease": 3,
+        "fmd": 3,
+        "antibiotics": 2,
+        "medical supplies": 1,
+        "l-one": 3,
+        "n-one": 3,
+        "germ labs": 2,
+        "vector": 2,
+        "gastroenteritis": 2,
+        "canisters": 2,
+        "type a": 1
+      }
+    },
+    "infrastructure": {
+      "label": "Infrastructure / cyber (SCADA, e-bombs)",
+      "terms": {
+        "scada": 3,
+        "e-bombs?": 4,
+        "electromagnetic pulse": 4,
+        "electromagnet ic pulse": 4,
+        "electric grid": 2,
+        "electric power": 2,
+        "natural gas pipelines": 2,
+        "black ice": 3,
+        "trusted insiders": 2,
+        "copper tubing": 1
+      }
+    },
+    "financing": {
+      "label": "Financing / money movement",
+      "terms": {
+        "wire transfer": 2,
+        "wire": 1,
+        "deposits?": 1,
+        "diamonds?": 2,
+        "tanzanite": 2,
+        "cash": 1,
+        "joint account": 2,
+        "funds": 1,
+        "fund-raising": 2,
+        "money": 1,
+        "\\$\\s?[\\d,]+": 1,
+        "fence": 2,
+        "payment": 1,
+        "rocks": 1
+      }
+    },
+    "infiltration": {
+      "label": "Infiltration / false identity / smuggling",
+      "terms": {
+        "passport": 1,
+        "fraudulent": 2,
+        "forged": 2,
+        "smuggled": 3,
+        "entered the usa illegally": 3,
+        "fake ids?": 2,
+        "alias": 1,
+        "posing as": 2,
+        "way north": 2,
+        "go north": 2,
+        "passage north": 2,
+        "new route": 2,
+        "crossed the border": 2,
+        "unregistered": 1,
+        "does not exist": 1,
+        "going north": 2,
+        "send them through": 2
+      }
+    },
+    "attack_planning": {
+      "label": "Attack planning / targeting",
+      "terms": {
+        "diagrams?": 2,
+        "maps?": 2,
+        "detailed (?:plans|drawings)": 3,
+        "drawings": 2,
+        "big events": 3,
+        "great things": 2,
+        "jihad\\w*": 2,
+        "destroy": 2,
+        "destructive activities": 3,
+        "insurgent": 2,
+        "against american forces": 3,
+        "match will be played": 2,
+        "ready to play": 2,
+        "singled out": 2
+      }
+    },
+    "training": {
+      "label": "Terrorist training / affiliation",
+      "terms": {
+        "training camp": 2,
+        "trained": 1,
+        "training": 1,
+        "explosives expert": 3,
+        "best student": 2,
+        "chemical weapons expert": 3,
+        "rosters": 2
+      }
+    }
+  },
+  "planned_markers": [
+    "will",
+    "would",
+    "going to",
+    "plans? to",
+    "planned to",
+    "planning to",
+    "a plan to",
+    "intend(?:ed|s)? to",
+    "on hold",
+    "be doing",
+    "scheduled",
+    "is due",
+    "expect",
+    "next year",
+    "for sure",
+    "might take",
+    "in good time",
+    "on the way",
+    "let you know"
+  ],
+  "target_pattern": "((?:[A-Z][\\w'\\.-]*\\s(?:of\\s)?){0,3}(?:Airport|Tower|Stadium|Shopping Mall|Mall|Casino|Embassy|Ship Channel|synagogues?|police HQ|Plum Island|electric grid|natural gas pipelines|food supply|cattlemen|tourist industry|American forces|Israelis|buildings))",
+  "target_context": [
+    "maps?",
+    "diagrams?",
+    "plans?",
+    "drawings",
+    "blow up",
+    "destroy",
+    "attack",
+    "target",
+    "singled out",
+    "against",
+    "suffer",
+    "bombing",
+    "jihad",
+    "use it"
+  ],
+  "status": {
+    "deceased": [
+      "was killed",
+      "were killed",
+      "killed were",
+      "throat slit"
+    ],
+    "in_custody": [
+      "arrested",
+      "apprehended",
+      "in custody",
+      "being held",
+      "was held",
+      "held for questioning",
+      "captured",
+      "incarcerated",
+      "now being held",
+      "apprehension of"
+    ],
+    "at_large": [
+      "location is not known",
+      "fled",
+      "has not seen",
+      "address unknown",
+      "unoccupied",
+      "not been seen",
+      "moved out",
+      "failed to locate",
+      "did not know where they went",
+      "no one named \\w+ had left"
+    ],
+    "cleared": [
+      "was cleared",
+      "cleared of",
+      "not the subject of further investigations",
+      "no interesting information",
+      "had no part",
+      "known not to be associated"
+    ]
+  },
+  "bystander_terms": [
+    "owner",
+    "landlord",
+    "rented (?:this|the) apartment from",
+    "teaches",
+    "kindergarten",
+    "booking agent",
+    "evicted",
+    "said he became suspicious",
+    "is not the subject",
+    "chemist who now teaches",
+    "operated by a man"
+  ],
+  "confirmed_code_words": [
+    "package",
+    "rocks",
+    "match",
+    "field",
+    "white meat",
+    "cocktails",
+    "father",
+    "mother",
+    "promotion",
+    "little greeting",
+    "big events",
+    "great things",
+    "my side",
+    "L-one",
+    "N-one"
+  ]
+}

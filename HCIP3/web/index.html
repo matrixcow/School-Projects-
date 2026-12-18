@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Intelligence Report Analysis</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Intelligence Report Analysis</h1>
+    <p>Project 3 - Human Computer Interaction - Ian Williams and Nick Zurawski</p>
+  </header>
+
+  <main>
+    <!-- How to use the tool -->
+    <section class="connections-guide" aria-label="How to explore the reports">
+      <strong>Explore the reports:</strong> Select any <span class="example-reference">underlined name</span>,
+      storyline, threat category, state or country, or time span to focus every view on the evidence behind it.
+      The panel that appears shows what is selected and links to the other views.
+      <span class="keyboard-help">Keyboard: use Tab to move between controls, the arrow keys to switch views, and Enter to select.</span>
+      <span id="dataset-stats" class="keyboard-help"></span>
+    </section>
+
+    <!-- Current selection (shared by every view) -->
+    <section id="connection-panel" class="connection-panel" aria-label="Current selection" aria-live="polite" hidden>
+      <span id="connection-summary"></span>
+      <div class="connection-actions">
+        <button type="button" data-goto="who">Show on network</button>
+        <button type="button" data-goto="what">Show storylines</button>
+        <button type="button" data-goto="when">Show on timeline and map</button>
+        <button type="button" data-goto="reports">Show reports</button>
+        <button type="button" id="clear-connection">Clear</button>
+      </div>
+    </section>
+
+    <!-- One tab per analysis question -->
+    <nav class="view-tabs" role="tablist" aria-label="Analysis views">
+      <button type="button" role="tab" id="tab-who" aria-controls="view-who" aria-selected="true">1. Who are the suspects?</button>
+      <button type="button" role="tab" id="tab-what" aria-controls="view-what" aria-selected="false" tabindex="-1">2. What did they plan?</button>
+      <button type="button" role="tab" id="tab-when" aria-controls="view-when" aria-selected="false" tabindex="-1">3. When and where?</button>
+      <button type="button" role="tab" id="tab-reports" aria-controls="view-reports" aria-selected="false" tabindex="-1">Reports</button>
+      <button type="button" role="tab" id="tab-quality" aria-controls="view-quality" aria-selected="false" tabindex="-1">Data quality</button>
+    </nav>
+
+    <!-- ===================== WHO ===================== -->
+    <section id="view-who" class="view" role="tabpanel" aria-labelledby="tab-who">
+      <h2>Who are the important suspects?</h2>
+      <p class="table-note">Each person's score combines how threatening the sentences naming them are, their part in
+        planned events, their position in the network, how often they appear, how many identities they use and
+        their links to known groups. Aliases are merged into one person.</p>
+
+      <div class="chart-controls" aria-label="Network options">
+        <label><input type="checkbox" id="show-orgs" checked> Organisations</label>
+        <label><input type="checkbox" id="show-addresses" checked> Shared addresses</label>
+        <label>Minimum suspect score
+          <input type="range" id="min-score" min="0" max="60" step="5" value="10">
+          <output id="min-score-value" for="min-score">10</output>
+        </label>
+      </div>
+      <figure class="chart-card">
+        <svg id="network-chart" role="img" aria-label="Network of people, organisations and addresses"></svg>
+        <figcaption class="legend" id="network-legend"></figcaption>
+      </figure>
+
+      <div id="person-detail" class="detail-card" hidden></div>
+
+      <div class="chart-controls">
+        <button type="button" id="toggle-suspects"></button>
+        <span>Score bar:</span>
+        <span id="score-legend" class="legend"></span>
+      </div>
+      <div class="table-wrapper">
+        <table id="suspect-table">
+          <caption>Suspects ranked by score (select a column heading to sort)</caption>
+          <thead></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ===================== WHAT ===================== -->
+    <section id="view-what" class="view" role="tabpanel" aria-labelledby="tab-what" hidden>
+      <h2>What did they plan to do?</h2>
+      <p class="table-note">Threat points come from a weighted list of terms found in each sentence. Storylines are
+        groups of reports joined by shared people, shared addresses and cross-references.</p>
+
+      <figure class="chart-card">
+        <svg id="category-chart" role="img" aria-label="Threat points by category"></svg>
+        <figcaption class="legend">Select a bar to focus on one kind of threat.</figcaption>
+      </figure>
+
+      <div class="table-wrapper">
+        <table id="thread-table">
+          <caption>Storylines (clusters of related reports)</caption>
+          <thead></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+
+      <div class="table-wrapper">
+        <table id="target-table">
+          <caption>Named targets (places mentioned next to plans, maps or attacks)</caption>
+          <thead></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+
+      <div class="table-wrapper">
+        <table id="intercept-table">
+          <caption>Intercepted speech and suspected code words</caption>
+          <thead></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ===================== WHEN / WHERE ===================== -->
+    <section id="view-when" class="view" role="tabpanel" aria-labelledby="tab-when" hidden>
+      <h2>When and where were the planned events scheduled to occur?</h2>
+      <p class="table-note">A <strong>planned</strong> event is dated after the report that mentions it, or is a
+        statement of intent. Drag across the timeline to select a time span.</p>
+
+      <div class="chart-controls" aria-label="Timeline options">
+        <label><input type="checkbox" class="status-filter" value="planned" checked> Planned</label>
+        <label><input type="checkbox" class="status-filter" value="occurred" checked> Occurred</label>
+        <label><input type="checkbox" class="status-filter" value="background"> Background (year only)</label>
+        <label>Range
+          <select id="time-range">
+            <option value="reports">2003 - 2004 (reporting period)</option>
+            <option value="all">All dates</option>
+          </select>
+        </label>
+      </div>
+      <figure class="chart-card">
+        <svg id="timeline-chart" role="img" aria-label="Timeline of events by storyline"></svg>
+        <figcaption class="legend" id="timeline-legend"></figcaption>
+      </figure>
+
+      <div class="chart-controls" aria-label="Map zoom">
+        <span>Zoom map to:</span>
+        <button type="button" class="map-zoom" data-region="world">World</button>
+        <button type="button" class="map-zoom" data-region="northAmerica">North America</button>
+        <button type="button" class="map-zoom" data-region="caribbean">Caribbean</button>
+        <button type="button" class="map-zoom" data-region="europe">Europe / North Africa</button>
+        <button type="button" class="map-zoom" data-region="southAsia">Middle East / South Asia</button>
+      </div>
+      <figure class="chart-card">
+        <svg id="map-chart" role="img" aria-label="Map of US states and countries named in the reports"></svg>
+        <figcaption class="legend" id="map-legend"></figcaption>
+      </figure>
+
+      <div class="table-wrapper">
+        <table id="planned-table">
+          <caption>Planned events, earliest first</caption>
+          <thead></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ===================== REPORTS ===================== -->
+    <section id="view-reports" class="view" role="tabpanel" aria-labelledby="tab-reports" hidden>
+      <h2>Reports</h2>
+      <div class="chart-controls">
+        <label>Search text <input type="search" id="report-search" placeholder="e.g. Semtex, Nassau, Hijazi"></label>
+      </div>
+
+      <article id="report-reader" class="detail-card" hidden></article>
+
+      <div class="table-wrapper">
+        <table id="report-table">
+          <caption id="report-caption">All reports</caption>
+          <thead></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ===================== DATA QUALITY ===================== -->
+    <section id="view-quality" class="view" role="tabpanel" aria-labelledby="tab-quality" hidden>
+      <h2>Data quality: what needs an analyst's review</h2>
+      <p class="table-note">The pipeline fixes and fills most data automatically. This tab lists what it could not
+        decide, what it changed, and what it suggests adding. Edit the files in <code>config/</code> and run
+        <code>python run_pipeline.py</code> again to apply a decision.</p>
+      <p id="quality-summary" class="table-note"></p>
+
+      <div class="table-wrapper">
+        <table id="place-issue-table">
+          <caption>Places that could not be resolved</caption>
+          <thead></thead><tbody></tbody>
+        </table>
+        <p class="table-note">To fix a city with no country: add it with its country (and US state) to
+          <code>config/gazetteer.json</code>.</p>
+      </div>
+
+      <div class="table-wrapper">
+        <table id="name-issue-table">
+          <caption>Names listed in a report but not found in its text</caption>
+          <thead></thead><tbody></tbody>
+        </table>
+      </div>
+
+      <div class="table-wrapper">
+        <table id="merge-table">
+          <caption>Probable alias merges (made by name matching - confirm they are the same person)</caption>
+          <thead></thead><tbody></tbody>
+        </table>
+        <p class="table-note">To undo a wrong merge: add the two names to <code>"distinct"</code> in
+          <code>config/aliases.json</code>. To record one you have confirmed: add it to <code>"same_person"</code>.</p>
+      </div>
+
+      <div class="table-wrapper">
+        <table id="org-text-table">
+          <caption>Organisations found in the report text (not listed in the ORGANIZATIONS field)</caption>
+          <thead></thead><tbody></tbody>
+        </table>
+        <p class="table-note">These are found by capitalised names ending in words such as Lines, Bank, Co., Hotel,
+          Airlines, Fund or Inc. They are already linked to their reports; check for anything that is not an
+          organisation.</p>
+      </div>
+
+      <div class="table-wrapper">
+        <table id="org-merge-table">
+          <caption>Organisation names merged automatically</caption>
+          <thead></thead><tbody></tbody>
+        </table>
+        <p class="table-note">Merged from bracketed abbreviations, case and punctuation differences, near-identical
+          spellings and the aliases in <code>config/organizations.json</code>. To merge names it missed, add them to
+          <code>"aliases"</code> there.</p>
+      </div>
+
+      <div class="table-wrapper">
+        <table id="code-word-table">
+          <caption>Code words found automatically (quoted in several intercepts, rare elsewhere)</caption>
+          <thead></thead><tbody></tbody>
+        </table>
+        <p id="confirmed-code-words" class="table-note"></p>
+      </div>
+
+      <div class="table-wrapper">
+        <table id="suggested-term-table">
+          <caption>Suggested threat terms (much more common in threatening sentences than elsewhere)</caption>
+          <thead></thead><tbody></tbody>
+        </table>
+        <p class="table-note">To accept a term: add it with a weight of 1 to 4 under a category in
+          <code>config/lexicon.json</code>.</p>
+      </div>
+
+      <details class="table-wrapper">
+        <summary id="correction-summary">Automatic place corrections</summary>
+        <table id="correction-table">
+          <thead></thead><tbody></tbody>
+        </table>
+      </details>
+    </section>
+  </main>
+
+  <div id="tooltip" class="tooltip" role="tooltip" hidden></div>
+
+  <script src="lib/d3.min.js"></script>
+  <script src="lib/topojson-client.min.js"></script>
+  <script src="data/world_countries.js"></script>
+  <script src="data/us_states.js"></script>
+  <script src="data/intel_data.js"></script>
+  <script src="script.js" defer></script>
+</body>
+</html>

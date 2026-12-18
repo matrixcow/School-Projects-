@@ -1,0 +1,35 @@
+{
+ "_comment": "Fallback only. Most places get their country and state from other reports in the dataset. List here (1) cities that never appear with a country or state, and (2) correct spellings that should win when the reports disagree (e.g. 'Ciudad Acuna' over 'Cuidad Acuna'). The Data quality tab lists places that still need an entry.",
+ "Plum Island": {
+  "country": "USA",
+  "state": "New York"
+ },
+ "Gizab": {
+  "country": "Afghanistan",
+  "state": ""
+ },
+ "Qalat": {
+  "country": "Afghanistan",
+  "state": ""
+ },
+ "Jeddah": {
+  "country": "Saudi Arabia",
+  "state": ""
+ },
+ "Blagoveshchensk": {
+  "country": "Russia",
+  "state": "Amur"
+ },
+ "Eagle Pass": {
+  "country": "USA",
+  "state": "Texas"
+ },
+ "Ciudad Acuna": {
+  "country": "Mexico",
+  "state": ""
+ },
+ "Strizhi": {
+  "country": "Russia",
+  "state": ""
+ }
+}
